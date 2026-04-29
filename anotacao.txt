@@ -1,0 +1,14 @@
+npm init -y 
+npm i -g typescript
+npm i ts-node 
+npm i express mysql2 dotenv @types/express @types/node
+tsc --init
+
+MVC
+
+MODEL         CRIAR LISTAR ALTERAR DELETAR
+CONTROLLER 
+ROTAS
+SERVIDOR
+
+FRONT         CRIAR LISTAR ALTERAR DELETAR
